@@ -1,0 +1,43 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cmake -B build)",
+      "Bash(cmake --build build --config Release)",
+      "Bash(python3)",
+      "Bash(powershell -Command \"Compress-Archive -Path 'ThanhServ_v2_Portable' -DestinationPath 'ThanhServ_v2_Portable.zip' -CompressionLevel Optimal\")",
+      "Bash(sort -k5 -hr)",
+      "Bash(powershell *)",
+      "Bash(grep -E '\\\\.\\(zip|md|txt\\)$')",
+      "Bash(./build_release.bat *)",
+      "Bash(./ThanhServ.exe)",
+      "Bash(./package_portable.bat *)",
+      "PowerShell(.\\\\package_portable.bat)",
+      "Bash(awk '{print $9, $5}')",
+      "Bash(dir \"E:\\\\Projects\\\\thanhserv\")",
+      "Bash(./rebuild_release.bat)",
+      "PowerShell(Compress-Archive *)",
+      "PowerShell(Remove-Item *)",
+      "Bash(cmake *)",
+      "PowerShell(.\\\\build_direct.bat)",
+      "PowerShell(.\\\\package_release.bat)",
+      "Bash(where opencv_world*.dll)",
+      "Bash(./vcpkg install *)",
+      "Bash(grep -E \"\\\\.\\(exe|dll|onnx\\)$\")",
+      "Bash(curl -s https://api.github.com/repos/microsoft/onnxruntime/releases)",
+      "Bash(curl -s https://api.github.com/repos/microsoft/onnxruntime/releases/tags/v1.26.0)",
+      "PowerShell(dir E:\\\\Projects\\\\thanhserv\\\\build\\\\Release\\\\ | Where-Object {$_.Name -match '\\\\.\\(txt|bat\\)$'} | Select-Object Name)",
+      "Bash(dir /s /b \"C:\\\\Users\\\\thanh\\\\Downloads\\\\FuelPred\\\\FuelPred\")",
+      "Bash(dir \"C:\\\\Users\\\\thanh\\\\Downloads\\\\FuelPred\\\\FuelPred\")",
+      "Bash(python -c \"import py_compile; py_compile.compile\\('app.py', doraise=True\\); print\\('app.py syntax OK'\\)\")",
+      "Bash(python -c \"import py_compile; py_compile.compile\\('app.py', doraise=True\\); print\\('OK'\\)\")",
+      "Bash(python -c ' *)",
+      "Bash(python -c \"import sys; sys.stdout.reconfigure\\(encoding='utf-8', errors='replace'\\); import plotly; print\\('plotly', plotly.__version__\\)\")",
+      "Bash(where python *)",
+      "Bash(C:\\\\Users\\\\thanh\\\\miniforge3\\\\python.exe *)",
+      "PowerShell(& \"C:\\\\Users\\\\thanh\\\\miniforge3\\\\python.exe\" -c \"import plotly; print\\('plotly', plotly.__version__\\)\")",
+      "Bash(\"C:\\\\Users\\\\thanh\\\\miniforge3\\\\Scripts\\\\streamlit.exe\" run *)",
+      "PowerShell(& \"C:\\\\Users\\\\thanh\\\\miniforge3\\\\python.exe\" -c \"import py_compile; py_compile.compile\\('c:/Users/thanh/Downloads/FuelPred/FuelPred/app.py', doraise=True\\); print\\('OK'\\)\")",
+      "Bash('C:\\\\Users\\\\thanh\\\\miniforge3\\\\python.exe' -c ' *)"
+    ]
+  }
+}

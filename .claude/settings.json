@@ -1,0 +1,6 @@
+{
+  "env": {
+    "ANTHROPIC_BASE_URL": "https://ckey.vn",
+    "ANTHROPIC_API_KEY": "sk-04a3919915db2039d5eb882ce4626fabf38c81eb342ea13fe858d7bf4cbff78c"
+  }
+}
